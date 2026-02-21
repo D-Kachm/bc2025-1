@@ -1,0 +1,8 @@
+{
+  "name": "bc2025-1",
+  "version": "1.0.0",
+  "main": "index.js",
+  "repository": "git@github.com:D-Kachm/bc2025-1.git",
+  "author": "D-Kachm web2025-1 <Denys.Kachmar@lnu.edu.ua>",
+  "license": "MIT"
+}
